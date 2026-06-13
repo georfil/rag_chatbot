@@ -95,12 +95,7 @@ source venv/bin/activate
 ### 3. Install dependencies
 
 ```bash
-pip install langchain langchain-community langchain-classic langchain-chroma \
-            langchain-openai langchain-cohere \
-            sentence-transformers \
-            chromadb sqlmodel \
-            gradio python-dotenv \
-            pypdf docx2txt rank-bm25
+pip install -r requirements.txt
 ```
 
 ### 4. Configure API keys
